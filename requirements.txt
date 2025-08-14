@@ -1,0 +1,9 @@
+ipykernel
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+pathlib
+scikit-learn
+xgboost

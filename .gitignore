@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Kaggle datasets (avoid uploading large data)
+*.csv
+*.zip
+*.json
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+
+# Python cache
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode settings
+.vscode/
